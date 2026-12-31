@@ -1,6 +1,7 @@
 # Datasets
 *ubyte*
 *_dataset/
+Companion/cc_jepa/datasets/
 data/
 q_net.pth
 Q_table.txt
