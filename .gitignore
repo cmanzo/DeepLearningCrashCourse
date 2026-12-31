@@ -2,6 +2,7 @@
 *ubyte*
 *_dataset/
 Companion/cc_jepa/datasets/
+Companion/cc_jepa/saved_models/
 data/
 q_net.pth
 Q_table.txt
